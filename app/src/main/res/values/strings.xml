@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ajusta Moinho</string>
+    <string name="subtitulo">Regulagem de espresso duplo</string>
+
+    <!-- Padrão -->
+    <string name="padrao_titulo">PARÂMETRO PADRÃO</string>
+    <string name="padrao_tempo_valor">28s</string>
+    <string name="padrao_tempo_label">tempo alvo</string>
+    <string name="padrao_volume_valor">45ml</string>
+    <string name="padrao_volume_label">volume</string>
+    <string name="padrao_tolerancia_valor">±2s</string>
+    <string name="padrao_tolerancia_label">tolerância</string>
+
+    <!-- Input -->
+    <string name="label_tempo">Tempo de extração</string>
+    <string name="hint_tempo">Digite o tempo em segundos</string>
+    <string name="btn_calcular">Calcular ajuste</string>
+
+    <!-- Erros -->
+    <string name="erro_campo_vazio">Informe o tempo de extração</string>
+    <string name="erro_tempo_invalido">Insira um tempo válido (1–120 segundos)</string>
+
+    <!-- Resultados -->
+    <string name="status_perfeito">Extração perfeita!</string>
+    <string name="status_rapido">Saiu rápido demais</string>
+    <string name="status_lento">Saiu lento demais</string>
+
+    <string name="direcao_afinar">➜ Afinar a moagem</string>
+    <string name="direcao_engrossar">➜ Engrossar a moagem</string>
+
+    <string name="intensidade_ajuste">Intensidade: %1$s (%2$s)</string>
+
+    <string name="tempo_extracao">Extração registrada: %1$d segundos</string>
+
+    <!-- Dicas -->
+    <string name="dica_perfeito">A extração está dentro do padrão de 26–30 segundos. Nenhum ajuste necessário. Continue com a regulagem atual!</string>
+    <string name="dica_rapido">A extração saiu %1$d segundo(s) mais rápido que o alvo. A moagem está grossa demais, fazendo a água passar rápido. Afine gradualmente e teste novamente após cada ajuste.</string>
+    <string name="dica_lento">A extração saiu %1$d segundo(s) mais lenta que o alvo. A moagem está fina demais, gerando resistência excessiva. Engrossssou gradualmente e teste novamente após cada ajuste.</string>
+
+    <!-- Acessibilidade -->
+    <string name="cd_icone_status">Ícone de status</string>
+</resources>
